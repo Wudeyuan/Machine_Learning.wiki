@@ -3,5 +3,5 @@
 > (机器学习实战)  
 2. 《_Hands-On Machine Learning with Scikit-Learn & TensorFlow_》\*\*  
 > (`Sklearn`与`TensorFlow`机器学习实用指南)  
-3. 《Introduction to Machine Learning with Python》  
+3. 《_Introduction to Machine Learning with Python_》  
 > (`Python`机器学习基础教程)
