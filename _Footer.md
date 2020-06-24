@@ -4,4 +4,4 @@
 2. 《_Hands-On Machine Learning with Scikit-Learn & TensorFlow_》\*\*  
 > (`Sklearn`与`TensorFlow`机器学习实用指南)  
 3. 《_Introduction to Machine Learning with Python_》  
-> (`Python`机器学习基础教程)
+> (`Python`机器学习基础教程)，对可视化的介绍非常不错
